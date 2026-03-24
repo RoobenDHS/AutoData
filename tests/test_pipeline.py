@@ -1,7 +1,7 @@
 import pytest
 import pandas as pd
 from pathlib import Path
-from autodata.core.pipeline import Pipeline, PipelineResult
+from datapilot.core.pipeline import Pipeline, PipelineResult
 
 def test_pipeline_basic_clean(tmp_path):
     # Create a dummy CSV
@@ -55,3 +55,4 @@ def test_pipeline_explicit_steps(tmp_path):
     
     assert result.success
     assert result.rows_out == 1
+

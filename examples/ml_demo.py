@@ -1,15 +1,15 @@
 """
-AutoData ML Preprocessing Demo 🧪
+datapilot ML Preprocessing Demo 🧪
 --------------------------------
 A clean, production-ready example of preparing data for Machine Learning models.
 """
 
-import autodata
+import datapilot
 
 def main():
     # 1. Run one-line ML preprocessing
     print("--- Running ML Preprocessing Workflow ---")
-    result = autodata.auto_ml_prep("MESS.csv", output="ml_ready.csv")
+    result = datapilot.auto_ml_prep("MESS.csv", output="ml_ready.csv")
 
     if result.success:
         print(f"Success! Processed {result.rows_in} -> {result.rows_out} rows.")
@@ -18,3 +18,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

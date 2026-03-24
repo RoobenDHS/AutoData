@@ -1,6 +1,6 @@
 import click
 from click.testing import CliRunner
-from autodata.cli.main import cli
+from datapilot.cli.main import cli
 from pathlib import Path
 
 def test_cli_info():
@@ -20,3 +20,4 @@ def test_cli_profile(tmp_path):
     assert result.exit_code == 0
     assert "Rows     : 2" in result.output
     assert "A" in result.output
+

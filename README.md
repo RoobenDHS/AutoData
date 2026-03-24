@@ -1,6 +1,6 @@
-# AutoData 🚀 — Production Grade Data Automation
+# DataPilot 🚀 — Production Grade Data Automation
 
-AutoData is an intelligent, memory-safe, and professional-grade engine for Python data automation. It simplifies complex cleaning, preprocessing, and analysis workflows into single commands.
+DataPilot is an intelligent, memory-safe, and professional-grade engine for Python data automation. It simplifies complex cleaning, preprocessing, and analysis workflows into single commands.
 
 ## ✨ Key Features
 - **One-Line Automation**: Simple API for ML Preprocessing and Business Analytics.
@@ -12,27 +12,27 @@ AutoData is an intelligent, memory-safe, and professional-grade engine for Pytho
 
 Clean any dataset in one line:
 ```python
-import autodata
-result = autodata.auto_clean("input.csv", "output.csv")
+import datapilot
+result = datapilot.auto_clean("input.csv", "output.csv")
 ```
 
 Prepare data for Machine Learning:
 ```python
-import autodata
-result = autodata.auto_ml_prep("data.csv", "ready_for_model.csv")
+import datapilot
+result = datapilot.auto_ml_prep("data.csv", "ready_for_model.csv")
 ```
 
 Run Data Intelligence Advisor:
 ```python
-import autodata
-autodata.analyze_dataset("raw_data.csv")
+import datapilot
+datapilot.analyze_dataset("raw_data.csv")
 ```
 
 ## 🛠 Advanced Usage
 
 For granular control, use the `Pipeline` class:
 ```python
-from autodata import Pipeline
+from datapilot import Pipeline
 
 pipe = Pipeline(template="analytics_cleaning")
 pipe.set_source("raw.csv")
@@ -44,12 +44,12 @@ result = pipe.run()
 
 ## 📦 Installation
 ```bash
-pip install autodata
+pip install datapilot
 ```
 
 ## 📂 Project Structure
-- `autodata/core/`: The core engine (Pipeline, Compiler, Runtime, Optimizer).
-- `autodata/simple/`: Professional public façade.
-- `autodata/intelligence/`: Suggestion and analysis engine.
-- `autodata/benchmark/`: Performance measurement suite.
-- `autodata/exceptions/`: Enterprise-grade error hierarchy.
+- `datapilot/core/`: The core engine (Pipeline, Compiler, Runtime, Optimizer).
+- `datapilot/simple/`: Professional public façade.
+- `datapilot/intelligence/`: Suggestion and analysis engine.
+- `datapilot/benchmark/`: Performance measurement suite.
+- `datapilot/exceptions/`: Enterprise-grade error hierarchy.

@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "autodata"
+name = "datapilot"
 version = "0.1.0"
 description = "Lightweight Intelligent Data Automation Engine — plug-and-play pipelines for everyone."
 readme = "README.md"
@@ -43,17 +43,17 @@ dev = [
 ]
 
 [project.scripts]
-autodata = "autodata.cli.main:cli"
+datapilot = "datapilot.cli.main:cli"
 
 [project.urls]
-Homepage = "https://github.com/your-org/autodata"
-Documentation = "https://autodata.readthedocs.io"
-Repository = "https://github.com/your-org/autodata"
-"Bug Tracker" = "https://github.com/your-org/autodata/issues"
+Homepage = "https://github.com/your-org/datapilot"
+Documentation = "https://datapilot.readthedocs.io"
+Repository = "https://github.com/your-org/datapilot"
+"Bug Tracker" = "https://github.com/your-org/datapilot/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["autodata*"]
+include = ["datapilot*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

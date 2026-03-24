@@ -1,6 +1,6 @@
 import pandas as pd
 import pytest
-from autodata.processors.steps import (
+from datapilot.processors.steps import (
     normalize_columns, remove_nulls, fill_nulls, type_cast, deduplicate
 )
 
@@ -32,3 +32,4 @@ def test_deduplicate():
     df = pd.DataFrame({"A": [1, 1, 2], "B": [1, 1, 3]})
     res = deduplicate(df)
     assert len(res) == 2
+

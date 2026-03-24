@@ -1,10 +1,10 @@
 """
-AutoData LLM Document Processing Demo 🤖
+datapilot LLM Document Processing Demo 🤖
 ----------------------------------------
 A clean, production-ready example of preparing text data for LLMs and Vector DBs.
 """
 
-import autodata
+import datapilot
 
 def main():
     # Use the Pipeline object for more control over the LLM workflow
@@ -14,7 +14,7 @@ def main():
     import pandas as pd
     df = pd.DataFrame({"text": ["This is a very long document about AI...", "Short text."] * 50})
     
-    pipe = autodata.Pipeline(template="llm_processing")
+    pipe = datapilot.Pipeline(template="llm_processing")
     pipe.set_source(df=df)
     pipe.set_output(None) # Memory-only mode for demo
     
@@ -26,3 +26,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
