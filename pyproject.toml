@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autodata"
+version = "0.1.0"
+description = "Lightweight Intelligent Data Automation Engine — plug-and-play pipelines for everyone."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["data", "pipeline", "automation", "etl", "cleaning", "ml", "preprocessing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "pandas>=1.5.0",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+    "click>=8.1",
+    "typing_extensions>=4.0; python_version < '3.11'",
+    "openpyxl>=3.0.0",
+    "pyarrow>=10.0.0",
+    "matplotlib>=3.6.0",
+    "seaborn>=0.12.0",
+    "psutil>=5.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+autodata = "autodata.cli.main:cli"
+
+[project.urls]
+Homepage = "https://github.com/your-org/autodata"
+Documentation = "https://autodata.readthedocs.io"
+Repository = "https://github.com/your-org/autodata"
+"Bug Tracker" = "https://github.com/your-org/autodata/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["autodata*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
